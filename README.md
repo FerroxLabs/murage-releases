@@ -6,7 +6,7 @@
 **Run a team of AI agents from one desktop app.**
 
 [![Latest release](https://img.shields.io/github/v/release/FerroxLabs/murage-releases)](https://github.com/FerroxLabs/murage-releases/releases/latest)
-[![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-FF6B35)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-FF6B35)](LICENSE)
 
 [Download](#download) · [What it does](#what-it-does) · [Current limits](#current-limits)
 
@@ -20,9 +20,7 @@ Murage brings your agents, conversations, tasks and approvals into one workspace
 
 **[Latest release and release notes](https://github.com/FerroxLabs/murage-releases/releases/latest)**
 
-**Murage 0.1.53** is a hotfix over 0.1.52: after Stop, or after the Claude engine auto-retried, a turn now settles and the next message goes through instead of leaving the bot busy, refusing saves or dropping the message. The release keeps everything 0.1.52 added: a Workspace pane beside the chat where you can see and edit each agent's files, agents that ask you a real question and get a real answer, local models as a first-class setup, connected apps on your FluxRouter account, and inline images, audio and video with saved-file cards shown right in the chat. Stop means stop on every engine, and all seven language packs are complete.
-
-The release retains parallel conversations across agents, clearer onboarding, a persistent Inbox, saved Files and reports, managed memory, independent conversation controls and native Fuigo updates. **Fuigo 1.0.13 is included.** See the [latest release notes](https://github.com/FerroxLabs/murage-releases/releases/latest) for the complete changes and platform verification.
+**Murage 1.0.23** is the current release, for Mac, Windows and Linux. Your own chat shows what you typed, a guided flow adds a skill or an MCP connection and checks it before saving, you can send a bot a voice note, and your Chief of Staff keeps a Today view. See the [latest release notes](https://github.com/FerroxLabs/murage-releases/releases/latest) for every change.
 
 These direct links always download the latest public release:
 
@@ -80,7 +78,7 @@ Review a Product Launch team before adding it. These screenshots use fictional d
 
 ## About this repository
 
-This public repository distributes official Murage installers, release notes and updater metadata. The Murage application source repository is currently private; this downloads repository does not provide a source checkout or developer build instructions. Its public availability does not change source access.
+This public repository distributes official Murage installers, release notes and updater metadata. The Murage application source is public at [FerroxLabs/murage](https://github.com/FerroxLabs/murage).
 
 Browse [all releases](https://github.com/FerroxLabs/murage-releases/releases) for previous versions and their notes.
 
@@ -88,4 +86,4 @@ Browse [all releases](https://github.com/FerroxLabs/murage-releases/releases) fo
 
 Murage is developed by **Ferrox Labs** and is a fork of [OpenMausBot](https://github.com/milind-soni/OpenMausBot), created by Milind Soni and its contributors. Murage is independently maintained and is not affiliated with or endorsed by the upstream project.
 
-Licensed under Apache 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Bundled third-party components retain their own licenses and attribution in the application distribution.
+Licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later). See [LICENSE](LICENSE) and [NOTICE](NOTICE). Murage builds on OpenMausBot; those portions remain under the Apache License 2.0. Bundled third-party components retain their own licenses and attribution in the application distribution.
