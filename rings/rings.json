@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "seq": 1,
+  "rings": {
+    "internal": {
+      "version": "1.0.25",
+      "since": "2026-12-09T12:56:09.738Z",
+      "halted": false
+    },
+    "beta": {
+      "version": "1.0.24",
+      "since": "2026-12-09T12:56:09.738Z",
+      "halted": false
+    },
+    "all": {
+      "version": "1.0.24",
+      "since": "2026-12-09T12:56:09.738Z",
+      "halted": false
+    }
+  },
+  "kill": [],
+  "issuedAt": "2026-12-09T12:56:09.738Z",
+  "expiresAt": "2026-12-12T12:56:09.738Z"
+}
