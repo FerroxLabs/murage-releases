@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "seq": 2,
-  "issuedAt": "2026-12-09T12:58:31.043Z",
-  "expiresAt": "2026-12-12T12:58:31.043Z",
+  "seq": 3,
+  "issuedAt": "2026-12-24T20:40:59.399Z",
+  "expiresAt": "2026-12-27T20:40:59.399Z",
   "rings": {
     "internal": {
-      "version": "1.0.25",
-      "since": "2026-12-09T12:56:09.738Z",
+      "version": "1.0.26",
+      "since": "2026-12-24T20:40:59.399Z",
       "halted": false
     },
     "beta": {
