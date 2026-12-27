@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "seq": 7,
-  "issuedAt": "2026-12-27T01:45:44.569Z",
-  "expiresAt": "2026-12-30T01:45:44.569Z",
+  "seq": 8,
+  "issuedAt": "2026-12-27T02:06:12.357Z",
+  "expiresAt": "2026-12-30T02:06:12.357Z",
   "rings": {
     "internal": {
       "version": "1.0.27",
@@ -15,8 +15,8 @@
       "halted": false
     },
     "all": {
-      "version": "1.0.26",
-      "since": "2026-12-24T21:20:33.585Z",
+      "version": "1.0.27",
+      "since": "2026-12-27T02:06:12.357Z",
       "halted": false
     }
   },
